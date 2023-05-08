@@ -9,4 +9,4 @@ El objetivo es proporcionar una plataforma web escalable y eficiente que permita
 
 [Entrega 2](https://github.com/AndresFUlloa/sistema-conversion-cloud/files/11305053/documento_arquitectura_e2.pdf)
 
-[Entrega 3]([documento_arquitectura_e3.pdf](https://github.com/AndresFUlloa/sistema-conversion-cloud/files/11415935/documento_arquitectura_e3.pdf))
+[Entrega 3]([documento_arquitectura_e3.pdf](https://github.com/AndresFUlloa/sistema-conversion-cloud/files/11415935/documento_arquitectura_e3.pdf)
