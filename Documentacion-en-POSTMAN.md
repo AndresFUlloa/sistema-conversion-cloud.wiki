@@ -8,3 +8,6 @@ Mediante el siguiente link se puede explorar la documentacion de la API:
 
 ### Link de Postman entrega 2 en la nube
 https://warped-meadow-704292.postman.co/workspace/Arquitecturas~417b8c0d-f0e5-42b3-a0dc-ac35f516fa45/folder/1827448-16c82113-5061-42e2-ae34-872189cec002?ctx=documentation
+
+### Link de Postman entrega 4 en la nube
+https://warped-meadow-704292.postman.co/workspace/Arquitecturas~417b8c0d-f0e5-42b3-a0dc-ac35f516fa45/request/1827448-092c2a3d-ef12-4429-aeba-96924f7bf15d
