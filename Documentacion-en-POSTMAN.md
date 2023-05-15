@@ -11,3 +11,5 @@ https://warped-meadow-704292.postman.co/workspace/Arquitecturas~417b8c0d-f0e5-42
 
 ### Link de Postman entrega 4 en la nube
 https://warped-meadow-704292.postman.co/workspace/Arquitecturas~417b8c0d-f0e5-42b3-a0dc-ac35f516fa45/request/1827448-092c2a3d-ef12-4429-aeba-96924f7bf15d
+
+[Carpeta con JSON Documentacion](https://github.com/AndresFUlloa/sistema-conversion-cloud/tree/main/collections)
